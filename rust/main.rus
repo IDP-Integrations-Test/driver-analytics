@@ -1,0 +1,8 @@
+fn calculate_driver_score(speed: f64, consistency: f64) -> f64 {
+    (speed * 0.7) + (consistency * 0.3)
+}
+
+fn main() {
+    let score = calculate_driver_score(85.0, 90.0);
+    println!("Driver Score: {}", score);
+}
