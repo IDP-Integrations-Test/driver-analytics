@@ -1,0 +1,14 @@
+apiVersion: harness.io/v1
+kind: instance
+type: instance
+identifier: Instancev1GitX
+name: Instance.v1.GitX
+owner: group:account/access_harnessYamlProd
+spec:
+  lifecycle: ''
+  system:
+  - system:account/IDP
+metadata:
+  description: Instance v1
+  tags:
+  - performance-test
